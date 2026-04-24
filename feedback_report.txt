@@ -1,0 +1,124 @@
+==================================================
+GUEST FEEDBACK ANALYSIS REPORT
+==================================================
+
+--- Individual Feedback Analysis ---
+
+Feedback: Guest: John - Room was fantastic, loved the view from the 12th floor.
+  Sentiment: positive
+  Category: room
+  Urgency: low
+  Summary: Guest John was very satisfied with the room and enjoyed the view from the 12th floor.
+
+Feedback: Guest: Sarah - Waited 45 minutes for check-in, unacceptable for a premium member.
+  Sentiment: negative
+  Category: staff
+  Urgency: high
+  Summary: Premium member experienced unacceptable 45-minute wait during check-in
+
+Feedback: Guest: Mike - The spa was amazing but the restaurant was overpriced.
+  Sentiment: mixed
+  Category: facilities
+  Urgency: low
+  Summary: Guest enjoyed the spa but found the restaurant prices too high.
+
+Feedback: Guest: Lisa - My room key stopped working twice and maintenance never showed up.
+  Sentiment: negative
+  Category: room
+  Urgency: high
+  Summary: Guest experienced repeated room key failures with no maintenance response.
+
+Feedback: Guest: Tom - Best Marriott experience ever, the staff went above and beyond.
+  Sentiment: positive
+  Category: staff
+  Urgency: low
+  Summary: Guest Tom had an exceptional experience praising staff for going above and beyond.
+
+--- Summary Report ---
+
+## Step-by-Step Analysis
+
+**Step 1 — Sentiment Count:**
+- Positive: 2 (John, Tom)
+- Negative: 2 (Sarah, Lisa)
+- Mixed: 1 (Mike)
+
+**Step 2 — Most Common Category:**
+- Room: 2 | Staff: 2 | Facilities: 1
+- **Room and Staff are tied** as the most common categories.
+
+**Step 3 — High Urgency Issues:**
+1. **Sarah** — 45-minute check-in wait for a premium member (Staff/Negative)
+2. **Lisa** — Room key failed twice with no maintenance response (Room/Negative)
+
+**Step 4 — Top Recommendation:**
+Address the check-in bottleneck immediately, as failing premium members carries the highest loyalty and revenue risk.
+
+---
+
+# Daily Guest Feedback Report
+**Date:** Today | **Property:** Marriott
+
+## Overview
+| Metric | Value |
+|---|---|
+| Total Feedbacks | 5 |
+| Positive | 2 (40%) |
+| Negative | 2 (40%) |
+| Mixed | 1 (20%) |
+
+Sentiment is evenly split between positive and negative, signaling **inconsistent service delivery** that requires immediate attention.
+
+## High Priority Issues
+> ⚠️ **2 issues require same-day resolution**
+
+1. **Premium Member Check-In Delay — Sarah**
+Waited 45 minutes at check-in. Unacceptable for loyalty tier guests. Risk: membership downgrade, negative reviews, churn.
+**Owner:** Front Desk Manager
+
+2. **Room Key & Maintenance Failure — Lisa**
+Key failed twice; maintenance never responded. Indicates a breakdown in both hardware and escalation protocols.
+**Owner:** Facilities + Maintenance Lead
+
+## Top Recommendation
+**Prioritize premium member service recovery immediately.** Contact Sarah directly with an apology and compensation (points, upgrade, or comp night). Simultaneously, audit the check-in queue process and maintenance response SLAs — both failures suggest systemic gaps, not isolated incidents.
+
+--- Raw JSON (for system integration) ---
+
+[
+  {
+    "sentiment": "positive",
+    "category": "room",
+    "urgency": "low",
+    "summary": "Guest John was very satisfied with the room and enjoyed the view from the 12th floor.",
+    "original_feedback": "Guest: John - Room was fantastic, loved the view from the 12th floor."
+  },
+  {
+    "sentiment": "negative",
+    "category": "staff",
+    "urgency": "high",
+    "summary": "Premium member experienced unacceptable 45-minute wait during check-in",
+    "original_feedback": "Guest: Sarah - Waited 45 minutes for check-in, unacceptable for a premium member."
+  },
+  {
+    "sentiment": "mixed",
+    "category": "facilities",
+    "urgency": "low",
+    "summary": "Guest enjoyed the spa but found the restaurant prices too high.",
+    "original_feedback": "Guest: Mike - The spa was amazing but the restaurant was overpriced."
+  },
+  {
+    "sentiment": "negative",
+    "category": "room",
+    "urgency": "high",
+    "summary": "Guest experienced repeated room key failures with no maintenance response.",
+    "original_feedback": "Guest: Lisa - My room key stopped working twice and maintenance never showed up."
+  },
+  {
+    "sentiment": "positive",
+    "category": "staff",
+    "urgency": "low",
+    "summary": "Guest Tom had an exceptional experience praising staff for going above and beyond.",
+    "original_feedback": "Guest: Tom - Best Marriott experience ever, the staff went above and beyond."
+  }
+]
